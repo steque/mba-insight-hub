@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="pestelTitle pestelDesc">
+  <title id="pestelTitle">PESTEL 六维宏观环境分析模型</title>
+  <desc id="pestelDesc">政治、经济、社会、技术、环境、法律六个维度的扫描框架。</desc>
+  <rect width="960" height="640" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">PESTEL：六维扫描宏观环境的变化信号</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">宏观分析不是罗列新闻，而是识别“影响行业结构、且不确定性高”的少数变量。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <g>
+      <rect x="48" y="112" width="278" height="196" rx="10" fill="#F2F5F9" stroke="#D6DFE8"/>
+      <circle cx="82" cy="148" r="18" fill="#1C3856"/>
+      <text x="82" y="154" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">P</text>
+      <text x="112" y="146" font-size="16" font-weight="700" fill="#10243A">政治 Political</text>
+      <text x="112" y="167" font-size="11.5" fill="#738092">政策稳定性、产业扶持、贸易关系</text>
+      <text x="70" y="200" font-size="13" fill="#263445">· 产业政策与补贴方向</text>
+      <text x="70" y="226" font-size="13" fill="#263445">· 税收、关税与贸易摩擦</text>
+      <text x="70" y="252" font-size="13" fill="#263445">· 政府监管态度与采购</text>
+      <text x="70" y="278" font-size="13" fill="#263445">· 地缘政治与供应链安全</text>
+    </g>
+    <g>
+      <rect x="341" y="112" width="278" height="196" rx="10" fill="#EDF6F1" stroke="#C9E0D2"/>
+      <circle cx="375" cy="148" r="18" fill="#0E7C66"/>
+      <text x="375" y="154" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">E</text>
+      <text x="405" y="146" font-size="16" font-weight="700" fill="#10243A">经济 Economic</text>
+      <text x="405" y="167" font-size="11.5" fill="#738092">增长、利率、通胀与购买力</text>
+      <text x="363" y="200" font-size="13" fill="#263445">· GDP、收入与消费信心</text>
+      <text x="363" y="226" font-size="13" fill="#263445">· 利率、汇率与融资成本</text>
+      <text x="363" y="252" font-size="13" fill="#263445">· 通胀与要素成本</text>
+      <text x="363" y="278" font-size="13" fill="#263445">· 行业周期与就业状况</text>
+    </g>
+    <g>
+      <rect x="634" y="112" width="278" height="196" rx="10" fill="#FBF4E6" stroke="#E8D5B0"/>
+      <circle cx="668" cy="148" r="18" fill="#B4690E"/>
+      <text x="668" y="154" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">S</text>
+      <text x="698" y="146" font-size="16" font-weight="700" fill="#10243A">社会 Social</text>
+      <text x="698" y="167" font-size="11.5" fill="#738092">人口、文化与生活方式</text>
+      <text x="656" y="200" font-size="13" fill="#263445">· 人口结构与家庭形态</text>
+      <text x="656" y="226" font-size="13" fill="#263445">· 消费观念与价值观</text>
+      <text x="656" y="252" font-size="13" fill="#263445">· 城市化与区域流动</text>
+      <text x="656" y="278" font-size="13" fill="#263445">· 教育与健康意识</text>
+    </g>
+    <g>
+      <rect x="48" y="326" width="278" height="196" rx="10" fill="#EDF2F8" stroke="#C6D6E7"/>
+      <circle cx="82" cy="362" r="18" fill="#2563A8"/>
+      <text x="82" y="368" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text>
+      <text x="112" y="360" font-size="16" font-weight="700" fill="#10243A">技术 Technological</text>
+      <text x="112" y="381" font-size="11.5" fill="#738092">技术替代、数字化与研发</text>
+      <text x="70" y="414" font-size="13" fill="#263445">· 关键技术成熟度曲线</text>
+      <text x="70" y="440" font-size="13" fill="#263445">· 替代技术的成本下降</text>
+      <text x="70" y="466" font-size="13" fill="#263445">· 数字化与自动化水平</text>
+      <text x="70" y="492" font-size="13" fill="#263445">· 数据、算法与平台能力</text>
+    </g>
+    <g>
+      <rect x="341" y="326" width="278" height="196" rx="10" fill="#F3F0F7" stroke="#DCCFE6"/>
+      <circle cx="375" cy="362" r="18" fill="#7C4D8B"/>
+      <text x="375" y="368" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">E</text>
+      <text x="405" y="360" font-size="16" font-weight="700" fill="#10243A">环境 Environmental</text>
+      <text x="405" y="381" font-size="11.5" fill="#738092">资源、气候与可持续要求</text>
+      <text x="363" y="414" font-size="13" fill="#263445">· 碳排与环保监管</text>
+      <text x="363" y="440" font-size="13" fill="#263445">· 能源与原材料约束</text>
+      <text x="363" y="466" font-size="13" fill="#263445">· 气候风险与供应链韧性</text>
+      <text x="363" y="492" font-size="13" fill="#263445">· ESG 与消费者期待</text>
+    </g>
+    <g>
+      <rect x="634" y="326" width="278" height="196" rx="10" fill="#FBEFEE" stroke="#E8C7C4"/>
+      <circle cx="668" cy="362" r="18" fill="#B0413E"/>
+      <text x="668" y="368" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">L</text>
+      <text x="698" y="360" font-size="16" font-weight="700" fill="#10243A">法律 Legal</text>
+      <text x="698" y="381" font-size="11.5" fill="#738092">准入、合规与知识产权</text>
+      <text x="656" y="414" font-size="13" fill="#263445">· 行业准入与牌照</text>
+      <text x="656" y="440" font-size="13" fill="#263445">· 劳动、数据与隐私法规</text>
+      <text x="656" y="466" font-size="13" fill="#263445">· 反垄断与消费者保护</text>
+      <text x="656" y="492" font-size="13" fill="#263445">· 知识产权与诉讼风险</text>
+    </g>
+  </g>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5">
+    <rect x="48" y="560" width="864" height="48" rx="8" fill="#10243A"/>
+    <text x="480" y="589" fill="#E7ECF2" text-anchor="middle">筛选标准：影响大（决定行业利润池）且 不确定性高（难以预测）→ 进入情景分析，而不是写进 PPT 装饰页</text>
+  </g>
+</svg>

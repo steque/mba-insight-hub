@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-labelledby="bcgTitle bcgDesc">
+  <title id="bcgTitle">波士顿矩阵</title>
+  <desc id="bcgDesc">按市场增长率与相对市场份额划分明星、问题、现金牛与瘦狗四类业务。</desc>
+  <rect width="900" height="640" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">波士顿矩阵：用增长与份额管理业务组合</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">横轴是相对市场份额（对竞争地位），纵轴是市场增长率（对资金需求）。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="140" y="120" width="330" height="205" fill="#FBF4E6"/>
+    <rect x="470" y="120" width="330" height="205" fill="#EDF2F8"/>
+    <rect x="140" y="325" width="330" height="205" fill="#EDF6F1"/>
+    <rect x="470" y="325" width="330" height="205" fill="#F3F4F6"/>
+
+    <line x1="140" y1="530" x2="810" y2="530" stroke="#10243A" stroke-width="1.6" marker-end=""/>
+    <line x1="140" y1="530" x2="140" y2="112" stroke="#10243A" stroke-width="1.6"/>
+    <line x1="470" y1="120" x2="470" y2="530" stroke="#FFFFFF" stroke-width="3"/>
+    <line x1="140" y1="325" x2="800" y2="325" stroke="#FFFFFF" stroke-width="3"/>
+
+    <text x="810" y="556" font-size="12.5" fill="#738092" text-anchor="end">相对市场份额（高 → 低）</text>
+    <text x="58" y="330" font-size="12.5" fill="#738092" transform="rotate(-90 58 330)" text-anchor="middle">市场增长率（低 → 高）</text>
+    <text x="470" y="552" font-size="11" fill="#9AA6B4" text-anchor="middle">1.0×</text>
+    <text x="128" y="335" font-size="11" fill="#9AA6B4" text-anchor="end">分界</text>
+
+    <circle cx="330" cy="205" r="60" fill="#C6A56B" fill-opacity="0.92"/>
+    <text x="330" y="198" font-size="17" font-weight="700" fill="#10243A" text-anchor="middle">明星 ★</text>
+    <text x="330" y="220" font-size="11.5" fill="#3C4B5C" text-anchor="middle">高增长 · 高份额</text>
+    <text x="330" y="240" font-size="11.5" fill="#3C4B5C" text-anchor="middle">继续投入，扩大领先</text>
+
+    <circle cx="662" cy="205" r="50" fill="#2563A8" fill-opacity="0.9"/>
+    <text x="662" y="198" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">问题 ?</text>
+    <text x="662" y="220" font-size="11.5" fill="#E8EFF7" text-anchor="middle">高增长 · 低份额</text>
+    <text x="662" y="240" font-size="11.5" fill="#E8EFF7" text-anchor="middle">选择性地投入或退出</text>
+
+    <circle cx="330" cy="432" r="54" fill="#0E7C66" fill-opacity="0.9"/>
+    <text x="330" y="425" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">现金牛 ¥</text>
+    <text x="330" y="447" font-size="11.5" fill="#E7F3EE" text-anchor="middle">低增长 · 高份额</text>
+    <text x="330" y="467" font-size="11.5" fill="#E7F3EE" text-anchor="middle">收获现金，反哺明星</text>
+
+    <circle cx="662" cy="438" r="40" fill="#8C9AAB" fill-opacity="0.9"/>
+    <text x="662" y="432" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">瘦狗</text>
+    <text x="662" y="453" font-size="11" fill="#F4F6F8" text-anchor="middle">低增长 · 低份额</text>
+
+    <rect x="48" y="574" width="804" height="40" rx="8" fill="#F7F8FA"/>
+    <text x="480" y="599" font-size="12" fill="#263445" text-anchor="middle">组合决策：明星要投、现金牛要收、问题要选、瘦狗要退——但“瘦狗”也可能是新业务的早期形态，需结合阶段判断。</text>
+  </g>
+</svg>

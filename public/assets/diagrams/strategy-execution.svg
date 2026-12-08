@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="seTitle seDesc">
+  <title id="seTitle">企业战略执行流程图</title>
+  <desc id="seDesc">从使命愿景到战略目标、战略地图、平衡计分卡、行动计划与预算，并通过复盘形成闭环。</desc>
+  <defs>
+    <marker id="seArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C6A56B"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="620" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">战略执行：把“想去哪”翻译成“本周做什么”</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">战略失败很少因为方向错，更多因为目标、指标、资源与复盘没有连成一条线。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="48" y="122" width="164" height="110" rx="9" fill="#10243A"/>
+    <text x="130" y="152" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">使命 · 愿景</text>
+    <text x="130" y="174" font-size="10.5" fill="#C6A56B" text-anchor="middle">我们为什么存在</text>
+    <text x="130" y="194" font-size="10" fill="#D8DFE8" text-anchor="middle">长期方向与边界</text>
+    <text x="130" y="214" font-size="10" fill="#D8DFE8" text-anchor="middle">不做什么同样重要</text>
+
+    <rect x="228" y="122" width="164" height="110" rx="9" fill="#EDF2F8" stroke="#C4D4E4"/>
+    <text x="310" y="152" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">战略目标</text>
+    <text x="310" y="174" font-size="10.5" fill="#738092">3–5 年的关键取舍</text>
+    <text x="310" y="194" font-size="10" fill="#263445" text-anchor="middle">增长从哪来？</text>
+    <text x="310" y="214" font-size="10" fill="#263445" text-anchor="middle">优势建在哪？</text>
+
+    <rect x="408" y="122" width="184" height="110" rx="9" fill="#EDF6F1" stroke="#C5DFD1"/>
+    <text x="500" y="152" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">战略地图</text>
+    <text x="500" y="174" font-size="10.5" fill="#738092">四个视角的因果链</text>
+    <text x="500" y="194" font-size="10" fill="#263445" text-anchor="middle">财务 · 客户</text>
+    <text x="500" y="214" font-size="10" fill="#263445" text-anchor="middle">流程 · 学习成长</text>
+
+    <rect x="608" y="122" width="164" height="110" rx="9" fill="#FBF4E6" stroke="#E3CFA8"/>
+    <text x="690" y="152" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">平衡计分卡</text>
+    <text x="690" y="174" font-size="10.5" fill="#738092">目标 · 指标 · 目标值</text>
+    <text x="690" y="194" font-size="10" fill="#263445" text-anchor="middle">每项战略配指标</text>
+    <text x="690" y="214" font-size="10" fill="#263445" text-anchor="middle">结果与领先指标</text>
+
+    <rect x="788" y="122" width="164" height="110" rx="9" fill="#FBEFEE" stroke="#E6C5C2"/>
+    <text x="870" y="152" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">行动计划与预算</text>
+    <text x="870" y="174" font-size="10.5" fill="#738092">谁、何时、多少资源</text>
+    <text x="870" y="194" font-size="10" fill="#263445" text-anchor="middle">项目 · 负责人 · 里程碑</text>
+    <text x="870" y="214" font-size="10" fill="#263445" text-anchor="middle">预算与人力配套</text>
+
+    <line x1="212" y1="177" x2="222" y2="177" stroke="#C6A56B" stroke-width="2" marker-end="url(#seArrow)"/>
+    <line x1="392" y1="177" x2="402" y2="177" stroke="#C6A56B" stroke-width="2" marker-end="url(#seArrow)"/>
+    <line x1="592" y1="177" x2="602" y2="177" stroke="#C6A56B" stroke-width="2" marker-end="url(#seArrow)"/>
+    <line x1="772" y1="177" x2="782" y2="177" stroke="#C6A56B" stroke-width="2" marker-end="url(#seArrow)"/>
+
+    <rect x="48" y="284" width="904" height="182" rx="12" fill="#F7F8FA"/>
+    <text x="70" y="312" font-size="12" font-weight="700" fill="#10243A">平衡计分卡的四个视角：自上而下是结果，自下而上是驱动</text>
+    <rect x="70" y="330" width="200" height="108" rx="8" fill="#FFFFFF" stroke="#D3DDE7"/>
+    <text x="170" y="356" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">财务视角</text>
+    <text x="170" y="378" font-size="10" fill="#738092" text-anchor="middle">收入增长 · 利润率</text>
+    <text x="170" y="396" font-size="10" fill="#738092" text-anchor="middle">ROE · 现金流</text>
+    <text x="170" y="420" font-size="10" fill="#4A5A6B" text-anchor="middle">股东如何看我们？</text>
+
+    <rect x="282" y="330" width="200" height="108" rx="8" fill="#FFFFFF" stroke="#D3DDE7"/>
+    <text x="382" y="356" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">客户视角</text>
+    <text x="382" y="378" font-size="10" fill="#738092" text-anchor="middle">份额 · 满意度</text>
+    <text x="382" y="396" font-size="10" fill="#738092" text-anchor="middle">留存 · 获客成本</text>
+    <text x="382" y="420" font-size="10" fill="#4A5A6B" text-anchor="middle">客户如何看我们？</text>
+
+    <rect x="494" y="330" width="200" height="108" rx="8" fill="#FFFFFF" stroke="#D3DDE7"/>
+    <text x="594" y="356" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">内部流程视角</text>
+    <text x="594" y="378" font-size="10" fill="#738092" text-anchor="middle">交付周期 · 质量</text>
+    <text x="594" y="396" font-size="10" fill="#738092" text-anchor="middle">创新 · 合规</text>
+    <text x="594" y="420" font-size="10" fill="#4A5A6B" text-anchor="middle">哪些流程必须卓越？</text>
+
+    <rect x="706" y="330" width="220" height="108" rx="8" fill="#FFFFFF" stroke="#D3DDE7"/>
+    <text x="816" y="356" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">学习与成长视角</text>
+    <text x="816" y="378" font-size="10" fill="#738092" text-anchor="middle">人才 · 能力 · 文化</text>
+    <text x="816" y="396" font-size="10" fill="#738092" text-anchor="middle">数据与系统</text>
+    <text x="816" y="420" font-size="10" fill="#4A5A6B" text-anchor="middle">我们能否持续改进？</text>
+
+    <rect x="48" y="500" width="904" height="64" rx="9" fill="#10243A"/>
+    <text x="500" y="526" font-size="12.5" font-weight="700" fill="#C6A56B" text-anchor="middle">复盘闭环：月度看指标、季度看战略假设、年度看资源重新配置</text>
+    <text x="500" y="548" font-size="10.5" fill="#D8DFE8" text-anchor="middle">没有预算与人事调整的复盘，只是汇报；没有假设检验的复盘，只是总结。</text>
+  </g>
+</svg>

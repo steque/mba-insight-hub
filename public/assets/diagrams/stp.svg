@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="stpTitle stpDesc">
+  <title id="stpTitle">STP 营销战略模型</title>
+  <desc id="stpDesc">市场细分、目标市场选择与品牌定位三步流程。</desc>
+  <defs>
+    <marker id="stpArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C6A56B"/>
+    </marker>
+  </defs>
+  <rect width="960" height="600" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">STP：先选对战场，再谈打法</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">Segmentation 细分 → Targeting 目标 → Positioning 定位，是营销战略的先后顺序，不能颠倒。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="40" y="112" width="270" height="330" rx="12" fill="#F2F5F9" stroke="#D3DDE7"/>
+    <rect x="345" y="112" width="270" height="330" rx="12" fill="#FBF4E6" stroke="#E3CFA8"/>
+    <rect x="650" y="112" width="270" height="330" rx="12" fill="#EDF6F1" stroke="#C5DFD1"/>
+
+    <circle cx="76" cy="148" r="18" fill="#1C3856"/>
+    <text x="76" y="154" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="106" y="146" font-size="17" font-weight="700" fill="#10243A">市场细分</text>
+    <text x="106" y="166" font-size="11" fill="#738092">Segmentation</text>
+    <text x="62" y="200" font-size="12" fill="#263445">按什么维度切分市场？</text>
+    <text x="62" y="226" font-size="12" fill="#263445">· 地理：区域、城市层级</text>
+    <text x="62" y="250" font-size="12" fill="#263445">· 人口：年龄、收入、职业</text>
+    <text x="62" y="274" font-size="12" fill="#263445">· 心理：价值观、生活方式</text>
+    <text x="62" y="298" font-size="12" fill="#263445">· 行为：场景、频次、忠诚度</text>
+    <text x="62" y="322" font-size="12" fill="#263445">· 需求：待解决的核心任务</text>
+    <rect x="62" y="344" width="226" height="74" rx="6" fill="#FFFFFF" stroke="#D3DDE7"/>
+    <text x="74" y="366" font-size="11" font-weight="700" fill="#10243A">有效细分标准</text>
+    <text x="74" y="386" font-size="10.5" fill="#4A5A6B">可衡量 · 足够大 · 可触达</text>
+    <text x="74" y="404" font-size="10.5" fill="#4A5A6B">有差异 · 可行动</text>
+
+    <circle cx="381" cy="148" r="18" fill="#B4690E"/>
+    <text x="381" y="154" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="411" y="146" font-size="17" font-weight="700" fill="#10243A">目标市场选择</text>
+    <text x="411" y="166" font-size="11" fill="#738092">Targeting</text>
+    <text x="367" y="200" font-size="12" fill="#263445">评估每个细分市场：</text>
+    <text x="367" y="226" font-size="12" fill="#263445">· 规模与增长速度</text>
+    <text x="367" y="250" font-size="12" fill="#263445">· 竞争强度与进入壁垒</text>
+    <text x="367" y="274" font-size="12" fill="#263445">· 与自身能力的匹配度</text>
+    <text x="367" y="298" font-size="12" fill="#263445">· 付费意愿与获客成本</text>
+    <text x="367" y="322" font-size="12" fill="#263445">· 战略价值与协同效应</text>
+    <rect x="367" y="344" width="226" height="74" rx="6" fill="#FFFFFF" stroke="#E3CFA8"/>
+    <text x="379" y="366" font-size="11" font-weight="700" fill="#10243A">三种覆盖策略</text>
+    <text x="379" y="386" font-size="10.5" fill="#4A5A6B">无差异 · 差异化 · 集中化</text>
+    <text x="379" y="404" font-size="10.5" fill="#4A5A6B">资源有限时优先“集中化”</text>
+
+    <circle cx="686" cy="148" r="18" fill="#0E7C66"/>
+    <text x="686" y="154" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="716" y="146" font-size="17" font-weight="700" fill="#10243A">品牌定位</text>
+    <text x="716" y="166" font-size="11" fill="#738092">Positioning</text>
+    <text x="672" y="200" font-size="12" fill="#263445">在目标客户心智中占据：</text>
+    <text x="672" y="226" font-size="12" fill="#263445">· 一个清晰的差异点</text>
+    <text x="672" y="250" font-size="12" fill="#263445">· 一组可信的支撑理由</text>
+    <text x="672" y="274" font-size="12" fill="#263445">· 一句记得住的话</text>
+    <text x="672" y="298" font-size="12" fill="#263445">· 一致的视觉与行为</text>
+    <text x="672" y="322" font-size="12" fill="#263445">· 长期重复，不轻易漂移</text>
+    <rect x="672" y="344" width="226" height="74" rx="6" fill="#FFFFFF" stroke="#C5DFD1"/>
+    <text x="684" y="366" font-size="11" font-weight="700" fill="#10243A">定位公式</text>
+    <text x="684" y="386" font-size="10.5" fill="#4A5A6B">为【目标人群】提供【独特价值】</text>
+    <text x="684" y="404" font-size="10.5" fill="#4A5A6B">因为【可信的差异点】</text>
+
+    <line x1="312" y1="277" x2="337" y2="277" stroke="#C6A56B" stroke-width="2.5" marker-end="url(#stpArrow)"/>
+    <line x1="617" y1="277" x2="642" y2="277" stroke="#C6A56B" stroke-width="2.5" marker-end="url(#stpArrow)"/>
+
+    <rect x="40" y="474" width="880" height="72" rx="10" fill="#10243A"/>
+    <text x="480" y="504" font-size="13" font-weight="700" fill="#C6A56B" text-anchor="middle">自检：如果一句话定位说不清“为谁、有何不同、凭什么”，说明 STP 还没做完。</text>
+    <text x="480" y="528" font-size="11.5" fill="#D8DFE8" text-anchor="middle">定位不是描述产品，而是描述客户头脑中的位置；它决定产品、价格、渠道与传播的全部选择。</text>
+  </g>
+</svg>

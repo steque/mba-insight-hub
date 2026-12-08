@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-labelledby="orgTitle orgDesc">
+  <title id="orgTitle">企业组织架构图</title>
+  <desc id="orgDesc">股东会、董事会、监事会与经营层的治理结构，以及总经理下设的职能部门。</desc>
+  <rect width="1000" height="640" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">企业组织架构：治理层与经营层如何分工</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">治理层决定“做什么、谁来监督”，经营层负责“怎么做成”；两层的会议、指标与问责必须分开。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="380" y="110" width="240" height="56" rx="8" fill="#10243A"/>
+    <text x="500" y="136" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">股东（大）会</text>
+    <text x="500" y="155" font-size="10" fill="#C6A56B" text-anchor="middle">所有权 · 重大事项表决</text>
+
+    <rect x="380" y="206" width="240" height="56" rx="8" fill="#1C3856"/>
+    <text x="500" y="232" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">董事会</text>
+    <text x="500" y="251" font-size="10" fill="#D8DFE8" text-anchor="middle">战略决策 · 选聘与考核 CEO</text>
+
+    <rect x="700" y="206" width="220" height="56" rx="8" fill="#F7F8FA" stroke="#D3DDE7" stroke-dasharray="5 4"/>
+    <text x="810" y="232" font-size="14" font-weight="700" fill="#10243A" text-anchor="middle">监事会</text>
+    <text x="810" y="251" font-size="10" fill="#738092" text-anchor="middle">监督董事与高管 · 独立报告</text>
+
+    <rect x="380" y="302" width="240" height="56" rx="8" fill="#C6A56B"/>
+    <text x="500" y="328" font-size="15" font-weight="700" fill="#10243A" text-anchor="middle">总经理 / CEO</text>
+    <text x="500" y="347" font-size="10" fill="#3C4B5C" text-anchor="middle">执行战略 · 经营结果负责</text>
+
+    <line x1="500" y1="166" x2="500" y2="200" stroke="#8C9AAB" stroke-width="1.6"/>
+    <line x1="500" y1="262" x2="500" y2="296" stroke="#8C9AAB" stroke-width="1.6"/>
+    <line x1="620" y1="234" x2="694" y2="234" stroke="#8C9AAB" stroke-width="1.4" stroke-dasharray="5 4"/>
+
+    <line x1="500" y1="358" x2="500" y2="392" stroke="#8C9AAB" stroke-width="1.6"/>
+    <line x1="140" y1="392" x2="860" y2="392" stroke="#8C9AAB" stroke-width="1.6"/>
+    <line x1="140" y1="392" x2="140" y2="420" stroke="#8C9AAB" stroke-width="1.4"/>
+    <line x1="284" y1="392" x2="284" y2="420" stroke="#8C9AAB" stroke-width="1.4"/>
+    <line x1="428" y1="392" x2="428" y2="420" stroke="#8C9AAB" stroke-width="1.4"/>
+    <line x1="572" y1="392" x2="572" y2="420" stroke="#8C9AAB" stroke-width="1.4"/>
+    <line x1="716" y1="392" x2="716" y2="420" stroke="#8C9AAB" stroke-width="1.4"/>
+    <line x1="860" y1="392" x2="860" y2="420" stroke="#8C9AAB" stroke-width="1.4"/>
+
+    <g>
+      <rect x="66" y="420" width="148" height="74" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+      <text x="140" y="448" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">市场部</text>
+      <text x="140" y="468" font-size="10" fill="#738092" text-anchor="middle">品牌 · 传播 · 线索</text>
+    </g>
+    <g>
+      <rect x="210" y="420" width="148" height="74" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+      <text x="284" y="448" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">销售部</text>
+      <text x="284" y="468" font-size="10" fill="#738092" text-anchor="middle">获客 · 转化 · 回款</text>
+    </g>
+    <g>
+      <rect x="354" y="420" width="148" height="74" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+      <text x="428" y="448" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">研发部</text>
+      <text x="428" y="468" font-size="10" fill="#738092" text-anchor="middle">产品 · 技术 · 创新</text>
+    </g>
+    <g>
+      <rect x="498" y="420" width="148" height="74" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+      <text x="572" y="448" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">生产 / 运营部</text>
+      <text x="572" y="468" font-size="10" fill="#738092" text-anchor="middle">交付 · 质量 · 成本</text>
+    </g>
+    <g>
+      <rect x="642" y="420" width="148" height="74" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+      <text x="716" y="448" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">财务部</text>
+      <text x="716" y="468" font-size="10" fill="#738092" text-anchor="middle">预算 · 核算 · 资金</text>
+    </g>
+    <g>
+      <rect x="786" y="420" width="148" height="74" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+      <text x="860" y="448" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">人力资源部</text>
+      <text x="860" y="468" font-size="10" fill="#738092" text-anchor="middle">招聘 · 绩效 · 文化</text>
+    </g>
+
+    <rect x="66" y="520" width="868" height="84" rx="10" fill="#F7F8FA"/>
+    <text x="86" y="546" font-size="12" font-weight="700" fill="#10243A">设计组织结构的四个问题</text>
+    <text x="86" y="570" font-size="11" fill="#263445">① 战略需要哪些关键能力？　② 决策应该放在哪一层？　③ 管理幅度是否合理？　④ 协同靠结构还是靠流程？</text>
+    <text x="86" y="592" font-size="10.5" fill="#738092">组织图不是权力图：真正的结构体现在“谁对什么结果负责、信息如何流动、冲突在哪里解决”。</text>
+  </g>
+</svg>

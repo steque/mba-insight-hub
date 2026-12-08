@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" role="img" aria-labelledby="swotTitle swotDesc">
+  <title id="swotTitle">SWOT 分析四象限图</title>
+  <desc id="swotDesc">优势、劣势、机会、威胁四象限，以及 SO、WO、ST、WT 四类交叉战略。</desc>
+  <rect width="960" height="660" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">SWOT 分析：把内外因素转换为战略选项</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">内部因素决定“能不能”，外部因素决定“值不值得”——真正的产出是四类交叉战略，而不是四张清单。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="64" y="122" font-size="12" fill="#738092">有利因素 ←</text>
+    <text x="880" y="122" font-size="12" fill="#738092" text-anchor="end">→ 不利因素</text>
+    <text x="48" y="260" font-size="12" fill="#738092" transform="rotate(-90 48 260)" text-anchor="middle">内部因素</text>
+    <text x="48" y="520" font-size="12" fill="#738092" transform="rotate(-90 48 520)" text-anchor="middle">外部因素</text>
+  </g>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="80" y="132" width="400" height="215" rx="10" fill="#EDF6F1" stroke="#BFDCCB"/>
+    <rect x="480" y="132" width="400" height="215" rx="10" fill="#FBEFEE" stroke="#E7C4C1"/>
+    <rect x="80" y="347" width="400" height="215" rx="10" fill="#EDF2F8" stroke="#C3D2E2"/>
+    <rect x="480" y="347" width="400" height="215" rx="10" fill="#FBF4E6" stroke="#E4D1AC"/>
+
+    <g>
+      <circle cx="116" cy="170" r="18" fill="#0E7C66"/>
+      <text x="116" y="176" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">S</text>
+      <text x="146" y="168" font-size="17" font-weight="700" fill="#0B5D4D">优势 Strengths</text>
+      <text x="146" y="189" font-size="12" fill="#4E6B62">我们比对手强在哪里？</text>
+      <text x="104" y="226" font-size="13" fill="#263445">· 品牌与客户关系</text>
+      <text x="104" y="252" font-size="13" fill="#263445">· 成本结构或技术壁垒</text>
+      <text x="104" y="278" font-size="13" fill="#263445">· 关键人才与组织能力</text>
+      <text x="104" y="304" font-size="13" fill="#263445">· 渠道、数据与稀缺资源</text>
+    </g>
+
+    <g>
+      <circle cx="516" cy="170" r="18" fill="#B0413E"/>
+      <text x="516" y="176" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">W</text>
+      <text x="546" y="168" font-size="17" font-weight="700" fill="#8F302E">劣势 Weaknesses</text>
+      <text x="546" y="189" font-size="12" fill="#7A5A58">哪些短板在限制增长？</text>
+      <text x="504" y="226" font-size="13" fill="#263445">· 品牌认知度不足</text>
+      <text x="504" y="252" font-size="13" fill="#263445">· 成本高、交付不稳定</text>
+      <text x="504" y="278" font-size="13" fill="#263445">· 关键岗位能力缺口</text>
+      <text x="504" y="304" font-size="13" fill="#263445">· 现金流或融资约束</text>
+    </g>
+
+    <g>
+      <circle cx="116" cy="385" r="18" fill="#2563A8"/>
+      <text x="116" y="391" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">O</text>
+      <text x="146" y="383" font-size="17" font-weight="700" fill="#1E4F86">机会 Opportunities</text>
+      <text x="146" y="404" font-size="12" fill="#4D6785">外部环境出现了什么窗口？</text>
+      <text x="104" y="441" font-size="13" fill="#263445">· 需求增长或政策红利</text>
+      <text x="104" y="467" font-size="13" fill="#263445">· 技术变革带来的新场景</text>
+      <text x="104" y="493" font-size="13" fill="#263445">· 对手失误与空白市场</text>
+      <text x="104" y="519" font-size="13" fill="#263445">· 供应链与渠道变化</text>
+    </g>
+
+    <g>
+      <circle cx="516" cy="385" r="18" fill="#B4690E"/>
+      <text x="516" y="391" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text>
+      <text x="546" y="383" font-size="17" font-weight="700" fill="#8A520C">威胁 Threats</text>
+      <text x="546" y="404" font-size="12" fill="#7A5F42">哪些变化会侵蚀现有优势？</text>
+      <text x="504" y="441" font-size="13" fill="#263445">· 新进入者与替代方案</text>
+      <text x="504" y="467" font-size="13" fill="#263445">· 价格战与利润压缩</text>
+      <text x="504" y="493" font-size="13" fill="#263445">· 监管、合规与舆情风险</text>
+      <text x="504" y="519" font-size="13" fill="#263445">· 客户偏好结构性迁移</text>
+    </g>
+
+    <rect x="412" y="316" width="136" height="62" rx="31" fill="#10243A" stroke="#FFFFFF" stroke-width="4"/>
+    <text x="480" y="342" font-size="13" font-weight="700" fill="#C6A56B" text-anchor="middle">交叉战略</text>
+    <text x="480" y="362" font-size="11" fill="#E7ECF2" text-anchor="middle">SO · WO · ST · WT</text>
+  </g>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5">
+    <rect x="80" y="586" width="800" height="44" rx="8" fill="#F7F8FA"/>
+    <text x="100" y="613" fill="#263445"><tspan font-weight="700" fill="#0E7C66">SO 增长型</tspan> 用优势抓机会　　<tspan font-weight="700" fill="#2563A8">WO 扭转型</tspan> 补短板抓机会　　<tspan font-weight="700" fill="#B4690E">ST 防御型</tspan> 用优势对冲威胁　　<tspan font-weight="700" fill="#B0413E">WT 收缩型</tspan> 降低暴露、及时止损</text>
+  </g>
+</svg>

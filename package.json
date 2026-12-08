@@ -1,0 +1,20 @@
+{
+  "name": "mba-insight-hub",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MBA 商学研习社 —— 面向职场人士与管理者的中文 MBA / EMBA 商业管理知识学习平台",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "screenshots": "node scripts/screenshots.mjs",
+    "qa": "node scripts/qa.mjs",
+    "test:ui": "node scripts/ui-check.mjs"
+  },
+  "devDependencies": {
+    "marked": "^12.0.2",
+    "playwright-core": "^1.49.1",
+    "vite": "^5.4.11"
+  }
+}

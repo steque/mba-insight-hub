@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="mapTitle mapDesc">
+  <title id="mapTitle">MBA 知识体系图</title>
+  <desc id="mapDesc">以管理学基础为底座，战略、财务、营销、组织行为、领导力、运营、人力资源与创业创新八个领域围绕商业决策整合。</desc>
+  <rect width="960" height="640" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">MBA 知识体系：一张地图看懂两年课程</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">底层是思维与工具，中层是八个职能领域，顶层是战略与领导——案例与实战把三层缝合成决策能力。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <ellipse cx="480" cy="350" rx="382" ry="222" fill="none" stroke="#E8EDF2" stroke-width="1.5" stroke-dasharray="5 7"/>
+
+    <line x1="480" y1="350" x2="480" y2="162" stroke="#D3DDE7" stroke-width="1.2"/>
+    <line x1="480" y1="350" x2="700" y2="224" stroke="#D3DDE7" stroke-width="1.2"/>
+    <line x1="480" y1="350" x2="810" y2="350" stroke="#D3DDE7" stroke-width="1.2"/>
+    <line x1="480" y1="350" x2="700" y2="476" stroke="#D3DDE7" stroke-width="1.2"/>
+    <line x1="480" y1="350" x2="480" y2="530" stroke="#D3DDE7" stroke-width="1.2"/>
+    <line x1="480" y1="350" x2="260" y2="476" stroke="#D3DDE7" stroke-width="1.2"/>
+    <line x1="480" y1="350" x2="150" y2="350" stroke="#D3DDE7" stroke-width="1.2"/>
+    <line x1="480" y1="350" x2="260" y2="224" stroke="#D3DDE7" stroke-width="1.2"/>
+
+    <rect x="386" y="282" width="188" height="136" rx="14" fill="#10243A"/>
+    <text x="480" y="318" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">MBA 知识体系</text>
+    <text x="480" y="341" font-size="10.5" fill="#C6A56B" text-anchor="middle">分析 → 决策 → 执行</text>
+    <text x="480" y="364" font-size="10.5" fill="#D8DFE8" text-anchor="middle">用同一套语言对话</text>
+    <text x="480" y="387" font-size="10.5" fill="#D8DFE8" text-anchor="middle">案例 · 数据 · 取舍</text>
+
+    <g>
+      <rect x="400" y="112" width="160" height="54" rx="9" fill="#EDF6F1" stroke="#C5DFD1"/>
+      <text x="480" y="135" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">战略管理</text>
+      <text x="480" y="154" font-size="9.5" fill="#738092" text-anchor="middle">取舍 · 定位 · 优势</text>
+    </g>
+    <g>
+      <rect x="700" y="198" width="160" height="54" rx="9" fill="#EDF2F8" stroke="#C4D4E4"/>
+      <text x="780" y="221" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">财务管理</text>
+      <text x="780" y="240" font-size="9.5" fill="#738092" text-anchor="middle">报表 · 比率 · 估值</text>
+    </g>
+    <g>
+      <rect x="760" y="324" width="160" height="54" rx="9" fill="#FBF4E6" stroke="#E3CFA8"/>
+      <text x="840" y="347" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">市场营销</text>
+      <text x="840" y="366" font-size="9.5" fill="#738092" text-anchor="middle">STP · 4P · 品牌</text>
+    </g>
+    <g>
+      <rect x="700" y="450" width="160" height="54" rx="9" fill="#F3F0F7" stroke="#DCCFE6"/>
+      <text x="780" y="473" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">组织行为学</text>
+      <text x="780" y="492" font-size="9.5" fill="#738092" text-anchor="middle">动机 · 团队 · 文化</text>
+    </g>
+    <g>
+      <rect x="400" y="504" width="160" height="54" rx="9" fill="#F7F8FA" stroke="#D3DDE7"/>
+      <text x="480" y="527" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">领导力</text>
+      <text x="480" y="546" font-size="9.5" fill="#738092" text-anchor="middle">自我 · 团队 · 变革</text>
+    </g>
+    <g>
+      <rect x="100" y="450" width="160" height="54" rx="9" fill="#FBEFEE" stroke="#E6C5C2"/>
+      <text x="180" y="473" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">运营管理</text>
+      <text x="180" y="492" font-size="9.5" fill="#738092" text-anchor="middle">精益 · 供应链 · 质量</text>
+    </g>
+    <g>
+      <rect x="40" y="324" width="160" height="54" rx="9" fill="#F2F5F9" stroke="#D3DDE7"/>
+      <text x="120" y="347" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">人力资源</text>
+      <text x="120" y="366" font-size="9.5" fill="#738092" text-anchor="middle">招聘 · 绩效 · 薪酬</text>
+    </g>
+    <g>
+      <rect x="100" y="198" width="160" height="54" rx="9" fill="#F2F5F9" stroke="#D3DDE7"/>
+      <text x="180" y="221" font-size="13" font-weight="700" fill="#10243A" text-anchor="middle">创业与创新</text>
+      <text x="180" y="240" font-size="9.5" fill="#738092" text-anchor="middle">画布 · MVP · 增长</text>
+    </g>
+
+    <rect x="48" y="586" width="864" height="38" rx="8" fill="#F7F8FA"/>
+    <text x="66" y="610" font-size="10.5" fill="#4A5A6B">底层：经济学 · 统计学 · 决策思维　｜　中层：八个职能领域　｜　顶层：战略、领导力与公司治理　｜　案例与实战贯穿三层</text>
+  </g>
+</svg>

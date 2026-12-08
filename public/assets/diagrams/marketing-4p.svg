@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" role="img" aria-labelledby="p4Title p4Desc">
+  <title id="p4Title">4P 营销组合模型</title>
+  <desc id="p4Desc">产品、价格、渠道、促销围绕目标市场与定位形成组合，并与 4C 对应。</desc>
+  <rect width="960" height="620" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">4P 营销组合：把定位翻译成一组可执行动作</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">4P 不是四个部门的清单，而是围绕同一价值主张的联动选择；改变任一项，其他三项都要重新校准。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="355" y="240" width="250" height="110" rx="55" fill="#10243A"/>
+    <text x="480" y="282" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">目标市场与定位</text>
+    <text x="480" y="306" font-size="11.5" fill="#C6A56B" text-anchor="middle">STP 的输出</text>
+    <text x="480" y="328" font-size="11.5" fill="#D8DFE8" text-anchor="middle">所有 4P 决策的共同锚点</text>
+
+    <rect x="70" y="110" width="300" height="170" rx="10" fill="#FBF4E6" stroke="#E3CFA8"/>
+    <text x="94" y="144" font-size="17" font-weight="700" fill="#10243A">产品 Product</text>
+    <text x="94" y="166" font-size="11" fill="#738092">卖什么：功能、品质、设计、服务</text>
+    <text x="94" y="194" font-size="12" fill="#263445">· 核心功能与使用场景</text>
+    <text x="94" y="218" font-size="12" fill="#263445">· 产品组合与生命周期</text>
+    <text x="94" y="242" font-size="12" fill="#263445">· 包装、服务与售后</text>
+    <text x="94" y="266" font-size="12" fill="#263445">· 与定位一致的取舍</text>
+
+    <rect x="590" y="110" width="300" height="170" rx="10" fill="#EDF6F1" stroke="#C5DFD1"/>
+    <text x="614" y="144" font-size="17" font-weight="700" fill="#10243A">价格 Price</text>
+    <text x="614" y="166" font-size="11" fill="#738092">收多少：定价逻辑与价格结构</text>
+    <text x="614" y="194" font-size="12" fill="#263445">· 成本、竞争与支付意愿</text>
+    <text x="614" y="218" font-size="12" fill="#263445">· 撇脂 / 渗透 / 组合定价</text>
+    <text x="614" y="242" font-size="12" fill="#263445">· 折扣、账期与订阅</text>
+    <text x="614" y="266" font-size="12" fill="#263445">· 价格与品牌的一致性</text>
+
+    <rect x="70" y="360" width="300" height="170" rx="10" fill="#EDF2F8" stroke="#C4D4E4"/>
+    <text x="94" y="394" font-size="17" font-weight="700" fill="#10243A">渠道 Place</text>
+    <text x="94" y="416" font-size="11" fill="#738092">在哪买：触达与交付路径</text>
+    <text x="94" y="444" font-size="12" fill="#263445">· 直销 / 分销 / 平台</text>
+    <text x="94" y="468" font-size="12" fill="#263445">· 覆盖、库存与履约</text>
+    <text x="94" y="492" font-size="12" fill="#263445">· 渠道冲突与价格管控</text>
+    <text x="94" y="516" font-size="12" fill="#263445">· 购买体验与便利性</text>
+
+    <rect x="590" y="360" width="300" height="170" rx="10" fill="#FBEFEE" stroke="#E6C5C2"/>
+    <text x="614" y="394" font-size="17" font-weight="700" fill="#10243A">促销 Promotion</text>
+    <text x="614" y="416" font-size="11" fill="#738092">怎么说：整合传播与转化</text>
+    <text x="614" y="444" font-size="12" fill="#263445">· 内容、广告与公关</text>
+    <text x="614" y="468" font-size="12" fill="#263445">· 销售促进与人员销售</text>
+    <text x="614" y="492" font-size="12" fill="#263445">· 私域、社群与复购</text>
+    <text x="614" y="516" font-size="12" fill="#263445">· 传播信息与定位一致</text>
+
+    <line x1="370" y1="240" x2="330" y2="214" stroke="#C6A56B" stroke-width="1.8"/>
+    <line x1="590" y1="240" x2="630" y2="214" stroke="#C6A56B" stroke-width="1.8"/>
+    <line x1="370" y1="350" x2="330" y2="392" stroke="#C6A56B" stroke-width="1.8"/>
+    <line x1="590" y1="350" x2="630" y2="392" stroke="#C6A56B" stroke-width="1.8"/>
+
+    <rect x="70" y="554" width="820" height="42" rx="8" fill="#F7F8FA"/>
+    <text x="480" y="580" font-size="11.5" fill="#263445" text-anchor="middle">4P → 4C：产品→顾客价值　价格→顾客成本　渠道→便利　促销→沟通　｜　检验标准：四项选择是否指向同一个定位</text>
+  </g>
+</svg>

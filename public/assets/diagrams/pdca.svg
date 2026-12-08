@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-labelledby="pdcaTitle pdcaDesc">
+  <title id="pdcaTitle">PDCA 持续改进循环</title>
+  <desc id="pdcaDesc">计划、执行、检查、处理四个阶段循环推进，每一轮都把标准抬高。</desc>
+  <defs>
+    <marker id="pdcaArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C6A56B"/>
+    </marker>
+  </defs>
+  <rect width="900" height="640" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">PDCA 循环：让改进成为日常，而不是运动</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">Plan 计划 → Do 执行 → Check 检查 → Act 处理；关键在 Act：把有效做法标准化，把无效假设淘汰。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <circle cx="450" cy="330" r="205" fill="none" stroke="#E8EDF2" stroke-width="2" stroke-dasharray="6 8"/>
+    <circle cx="450" cy="330" r="120" fill="#10243A"/>
+    <text x="450" y="318" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">持续改进</text>
+    <text x="450" y="344" font-size="12" fill="#C6A56B" text-anchor="middle">每一轮抬高一次标准</text>
+    <text x="450" y="366" font-size="11" fill="#D8DFE8" text-anchor="middle">Standard → Improve → New Standard</text>
+
+    <rect x="320" y="112" width="260" height="104" rx="10" fill="#EDF2F8" stroke="#C4D4E4"/>
+    <circle cx="352" cy="144" r="17" fill="#2563A8"/>
+    <text x="352" y="150" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">P</text>
+    <text x="382" y="142" font-size="16" font-weight="700" fill="#10243A">计划 Plan</text>
+    <text x="382" y="162" font-size="10.5" fill="#738092">定义问题，设定目标与假设</text>
+    <text x="338" y="190" font-size="11" fill="#263445">现状数据 · 根因分析 · 可验证的假设</text>
+
+    <rect x="588" y="278" width="260" height="104" rx="10" fill="#EDF6F1" stroke="#C5DFD1"/>
+    <circle cx="620" cy="310" r="17" fill="#0E7C66"/>
+    <text x="620" y="316" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">D</text>
+    <text x="650" y="308" font-size="16" font-weight="700" fill="#10243A">执行 Do</text>
+    <text x="650" y="328" font-size="10.5" fill="#738092">小范围试点，快速收集数据</text>
+    <text x="606" y="356" font-size="11" fill="#263445">先试点后推广 · 记录过程变量</text>
+
+    <rect x="320" y="444" width="260" height="104" rx="10" fill="#FBF4E6" stroke="#E3CFA8"/>
+    <circle cx="352" cy="476" r="17" fill="#B4690E"/>
+    <text x="352" y="482" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+    <text x="382" y="474" font-size="16" font-weight="700" fill="#10243A">检查 Check</text>
+    <text x="382" y="494" font-size="10.5" fill="#738092">对照目标，验证假设真伪</text>
+    <text x="338" y="522" font-size="11" fill="#263445">结果差异 · 过程偏差 · 意外发现</text>
+
+    <rect x="52" y="278" width="260" height="104" rx="10" fill="#FBEFEE" stroke="#E6C5C2"/>
+    <circle cx="84" cy="310" r="17" fill="#B0413E"/>
+    <text x="84" y="316" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+    <text x="114" y="308" font-size="16" font-weight="700" fill="#10243A">处理 Act</text>
+    <text x="114" y="328" font-size="10.5" fill="#738092">标准化有效做法，进入下一轮</text>
+    <text x="70" y="356" font-size="11" fill="#263445">更新 SOP · 培训 · 遗留问题归档</text>
+
+    <path d="M440 220 A 150 150 0 0 1 590 300" fill="none" stroke="#C6A56B" stroke-width="2" marker-end="url(#pdcaArrow)"/>
+    <path d="M590 400 A 150 150 0 0 1 440 444" fill="none" stroke="#C6A56B" stroke-width="2" marker-end="url(#pdcaArrow)"/>
+    <path d="M330 444 A 150 150 0 0 1 180 400" fill="none" stroke="#C6A56B" stroke-width="2" marker-end="url(#pdcaArrow)"/>
+    <path d="M180 300 A 150 150 0 0 1 330 220" fill="none" stroke="#C6A56B" stroke-width="2" marker-end="url(#pdcaArrow)"/>
+
+    <rect x="48" y="582" width="804" height="40" rx="8" fill="#F7F8FA"/>
+    <text x="450" y="607" font-size="11.5" fill="#263445" text-anchor="middle">常见误区：只做 P 和 D，跳过 C 和 A——没有检查就没有学习，没有标准化就没有复利。</text>
+  </g>
+</svg>

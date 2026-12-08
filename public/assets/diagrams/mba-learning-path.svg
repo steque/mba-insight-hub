@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="pathTitle pathDesc">
+  <title id="pathTitle">MBA 学习路线图</title>
+  <desc id="pathDesc">十二个月四阶段：建立坐标系、掌握核心工具、深入职能模块、案例整合与输出。</desc>
+  <defs>
+    <marker id="pathArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C6A56B"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="560" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">MBA 自学路线：12 个月，四个阶段</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">每周 5–7 小时，以“输入 → 框架 → 案例 → 输出”闭环推进；阶段产出比阅读数量更重要。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <line x1="64" y1="150" x2="936" y2="150" stroke="#E8EDF2" stroke-width="2"/>
+    <line x1="64" y1="150" x2="936" y2="150" stroke="#C6A56B" stroke-width="2" marker-end="url(#pathArrow)"/>
+
+    <g>
+      <circle cx="150" cy="150" r="14" fill="#10243A" stroke="#FFFFFF" stroke-width="4"/>
+      <text x="150" y="132" font-size="11" font-weight="700" fill="#C6A56B" text-anchor="middle">第 1–2 月</text>
+      <rect x="48" y="188" width="210" height="250" rx="10" fill="#F2F5F9" stroke="#D3DDE7"/>
+      <text x="68" y="216" font-size="12" font-weight="700" fill="#738092">阶段 01</text>
+      <text x="68" y="244" font-size="16" font-weight="700" fill="#10243A">建立商业坐标系</text>
+      <text x="68" y="272" font-size="11" fill="#263445">· 读懂 MBA 知识地图</text>
+      <text x="68" y="292" font-size="11" fill="#263445">· 管理学四大职能</text>
+      <text x="68" y="312" font-size="11" fill="#263445">· 商业语言与基本概念</text>
+      <rect x="64" y="330" width="178" height="88" rx="6" fill="#FFFFFF" stroke="#D3DDE7"/>
+      <text x="76" y="352" font-size="10.5" font-weight="700" fill="#10243A">阶段产出</text>
+      <text x="76" y="372" font-size="10" fill="#4A5A6B">画出个人知识体系图，</text>
+      <text x="76" y="388" font-size="10" fill="#4A5A6B">标出已懂 / 模糊 / 空白。</text>
+    </g>
+
+    <g>
+      <circle cx="382" cy="150" r="14" fill="#1C3856" stroke="#FFFFFF" stroke-width="4"/>
+      <text x="382" y="132" font-size="11" font-weight="700" fill="#C6A56B" text-anchor="middle">第 3–5 月</text>
+      <rect x="280" y="188" width="210" height="250" rx="10" fill="#EDF2F8" stroke="#C4D4E4"/>
+      <text x="300" y="216" font-size="12" font-weight="700" fill="#738092">阶段 02</text>
+      <text x="300" y="244" font-size="16" font-weight="700" fill="#10243A">掌握核心分析工具</text>
+      <text x="300" y="272" font-size="11" fill="#263445">· SWOT 与波特五力</text>
+      <text x="300" y="292" font-size="11" fill="#263445">· STP 与 4P</text>
+      <text x="300" y="312" font-size="11" fill="#263445">· 三张财务报表</text>
+      <rect x="296" y="330" width="178" height="88" rx="6" fill="#FFFFFF" stroke="#C4D4E4"/>
+      <text x="308" y="352" font-size="10.5" font-weight="700" fill="#10243A">阶段产出</text>
+      <text x="308" y="372" font-size="10" fill="#4A5A6B">完成一份五力分析表</text>
+      <text x="308" y="388" font-size="10" fill="#4A5A6B">与一份 SWOT 交叉战略表。</text>
+    </g>
+
+    <g>
+      <circle cx="614" cy="150" r="14" fill="#1C3856" stroke="#FFFFFF" stroke-width="4"/>
+      <text x="614" y="132" font-size="11" font-weight="700" fill="#C6A56B" text-anchor="middle">第 6–9 月</text>
+      <rect x="512" y="188" width="210" height="250" rx="10" fill="#FBF4E6" stroke="#E3CFA8"/>
+      <text x="532" y="216" font-size="12" font-weight="700" fill="#738092">阶段 03</text>
+      <text x="532" y="244" font-size="16" font-weight="700" fill="#10243A">深入职能模块</text>
+      <text x="532" y="272" font-size="11" fill="#263445">· 财务比率与杜邦分析</text>
+      <text x="532" y="292" font-size="11" fill="#263445">· 激励、绩效与文化</text>
+      <text x="532" y="312" font-size="11" fill="#263445">· 运营改进与商业模式</text>
+      <rect x="528" y="330" width="178" height="88" rx="6" fill="#FFFFFF" stroke="#E3CFA8"/>
+      <text x="540" y="352" font-size="10.5" font-weight="700" fill="#10243A">阶段产出</text>
+      <text x="540" y="372" font-size="10" fill="#4A5A6B">拆解一家上市公司年报；</text>
+      <text x="540" y="388" font-size="10" fill="#4A5A6B">用画布重写自己公司的逻辑。</text>
+    </g>
+
+    <g>
+      <circle cx="846" cy="150" r="14" fill="#C6A56B" stroke="#FFFFFF" stroke-width="4"/>
+      <text x="846" y="132" font-size="11" font-weight="700" fill="#C6A56B" text-anchor="middle">第 10–12 月</text>
+      <rect x="744" y="188" width="210" height="250" rx="10" fill="#EDF6F1" stroke="#C5DFD1"/>
+      <text x="764" y="216" font-size="12" font-weight="700" fill="#738092">阶段 04</text>
+      <text x="764" y="244" font-size="16" font-weight="700" fill="#10243A">案例整合与输出</text>
+      <text x="764" y="272" font-size="11" fill="#263445">· 完整企业案例拆解</text>
+      <text x="764" y="292" font-size="11" fill="#263445">· 竞争战略与业务组合</text>
+      <text x="764" y="312" font-size="11" fill="#263445">· 个人行业研究报告</text>
+      <rect x="760" y="330" width="178" height="88" rx="6" fill="#FFFFFF" stroke="#C5DFD1"/>
+      <text x="772" y="352" font-size="10.5" font-weight="700" fill="#10243A">阶段产出</text>
+      <text x="772" y="372" font-size="10" fill="#4A5A6B">3000 字行业分析报告：</text>
+      <text x="772" y="388" font-size="10" fill="#4A5A6B">五力 + 财务 + 战略建议。</text>
+    </g>
+
+    <rect x="48" y="478" width="906" height="48" rx="8" fill="#10243A"/>
+    <text x="500" y="508" font-size="12" fill="#E7ECF2" text-anchor="middle">节奏建议：每阶段“2 篇教程 + 1 本书 + 1 次输出”，宁慢勿快；完成比完美重要。</text>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="vcTitle vcDesc">
+  <title id="vcTitle">企业价值链模型</title>
+  <desc id="vcDesc">基本活动与支持活动构成企业价值链，竞争优势来自具体活动及其联系。</desc>
+  <rect width="1000" height="620" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">价值链：竞争优势藏在具体活动里</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">竞争优势不在“公司层面”的口号里，而在每一项活动的成本与客户感知价值中。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="48" y="122" font-size="12" font-weight="700" fill="#738092">支持活动</text>
+    <rect x="48" y="136" width="160" height="58" rx="6" fill="#F2F5F9" stroke="#D3DDE7"/>
+    <text x="128" y="160" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">企业基础设施</text>
+    <text x="128" y="179" font-size="10.5" fill="#738092" text-anchor="middle">战略、财务、法务、IT</text>
+    <rect x="48" y="202" width="160" height="58" rx="6" fill="#F2F5F9" stroke="#D3DDE7"/>
+    <text x="128" y="226" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">人力资源管理</text>
+    <text x="128" y="245" font-size="10.5" fill="#738092" text-anchor="middle">招聘、培养、激励</text>
+    <rect x="48" y="268" width="160" height="58" rx="6" fill="#F2F5F9" stroke="#D3DDE7"/>
+    <text x="128" y="292" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">技术开发</text>
+    <text x="128" y="311" font-size="10.5" fill="#738092" text-anchor="middle">研发、工艺、数据</text>
+    <rect x="48" y="334" width="160" height="58" rx="6" fill="#F2F5F9" stroke="#D3DDE7"/>
+    <text x="128" y="358" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">采购</text>
+    <text x="128" y="377" font-size="10.5" fill="#738092" text-anchor="middle">原材料、设备、服务</text>
+
+    <rect x="228" y="136" width="720" height="256" rx="10" fill="#FBFBF8" stroke="#E2E6EB" stroke-dasharray="4 6"/>
+    <text x="588" y="166" font-size="11" fill="#9AA6B4" text-anchor="middle">支持活动贯穿整条价值链，而不是独立部门</text>
+
+    <text x="48" y="430" font-size="12" font-weight="700" fill="#738092">基本活动</text>
+    <rect x="228" y="410" width="132" height="130" rx="8" fill="#EDF6F1" stroke="#C5DFD1"/>
+    <text x="294" y="440" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">内部物流</text>
+    <text x="294" y="462" font-size="10.5" fill="#738092" text-anchor="middle">收货 · 仓储</text>
+    <text x="294" y="480" font-size="10.5" fill="#738092" text-anchor="middle">库存管理</text>
+    <text x="294" y="510" font-size="10" fill="#0E7C66" text-anchor="middle">成本 / 周转</text>
+
+    <rect x="372" y="410" width="132" height="130" rx="8" fill="#EDF6F1" stroke="#C5DFD1"/>
+    <text x="438" y="440" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">生产运营</text>
+    <text x="438" y="462" font-size="10.5" fill="#738092" text-anchor="middle">加工 · 组装</text>
+    <text x="438" y="480" font-size="10.5" fill="#738092" text-anchor="middle">质量控制</text>
+    <text x="438" y="510" font-size="10" fill="#0E7C66" text-anchor="middle">质量 / 效率</text>
+
+    <rect x="516" y="410" width="132" height="130" rx="8" fill="#EDF6F1" stroke="#C5DFD1"/>
+    <text x="582" y="440" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">外部物流</text>
+    <text x="582" y="462" font-size="10.5" fill="#738092" text-anchor="middle">成品仓储</text>
+    <text x="582" y="480" font-size="10.5" fill="#738092" text-anchor="middle">订单履约</text>
+    <text x="582" y="510" font-size="10" fill="#0E7C66" text-anchor="middle">交付 / 速度</text>
+
+    <rect x="660" y="410" width="132" height="130" rx="8" fill="#EDF6F1" stroke="#C5DFD1"/>
+    <text x="726" y="440" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">市场与销售</text>
+    <text x="726" y="462" font-size="10.5" fill="#738092" text-anchor="middle">品牌 · 定价</text>
+    <text x="726" y="480" font-size="10.5" fill="#738092" text-anchor="middle">渠道 · 销售</text>
+    <text x="726" y="510" font-size="10" fill="#0E7C66" text-anchor="middle">溢价 / 获客</text>
+
+    <rect x="804" y="410" width="132" height="130" rx="8" fill="#EDF6F1" stroke="#C5DFD1"/>
+    <text x="870" y="440" font-size="12.5" font-weight="700" fill="#10243A" text-anchor="middle">服务</text>
+    <text x="870" y="462" font-size="10.5" fill="#738092" text-anchor="middle">安装 · 维修</text>
+    <text x="870" y="480" font-size="10.5" fill="#738092" text-anchor="middle">客户成功</text>
+    <text x="870" y="510" font-size="10" fill="#0E7C66" text-anchor="middle">复购 / 口碑</text>
+
+    <rect x="948" y="410" width="28" height="130" rx="4" fill="#C6A56B"/>
+    <text x="962" y="452" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" transform="rotate(90 962 452)">利润 / 边际</text>
+
+    <rect x="48" y="564" width="904" height="38" rx="8" fill="#F7F8FA"/>
+    <text x="500" y="588" font-size="11.5" fill="#263445" text-anchor="middle">分析方法：逐项列出成本占比与客户感知价值，找出“成本高但客户无感”和“客户敏感但投入不足”的活动。</text>
+  </g>
+</svg>

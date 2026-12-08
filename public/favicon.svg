@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="MBA 商学研习社">
+  <rect width="64" height="64" rx="12" fill="#10243A"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="9" fill="none" stroke="#C6A56B" stroke-width="1.2" opacity="0.8"/>
+  <path d="M17 45V21h3.6l11.4 14.2L43.4 21H47v24h-4.2V29.4L32 43.6 21.2 29.4V45z" fill="#F7F8FA"/>
+  <path d="M17 49.5h30" stroke="#C6A56B" stroke-width="2" stroke-linecap="round"/>
+</svg>

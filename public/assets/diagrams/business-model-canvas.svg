@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-labelledby="bmcTitle bmcDesc">
+  <title id="bmcTitle">商业模式画布</title>
+  <desc id="bmcDesc">九个模块覆盖客户、价值主张、基础设施与财务结构，描述一门生意如何创造与捕获价值。</desc>
+  <rect width="1000" height="640" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#10243A">商业模式画布：九个模块讲清一门生意</text>
+  <text x="30" y="64" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#738092">Business Model Canvas · 先用一句话写清“为谁创造什么价值”，再填九个格子。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="20" y="86" width="184" height="360" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+    <rect x="214" y="86" width="184" height="176" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+    <rect x="214" y="270" width="184" height="176" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+    <rect x="408" y="86" width="184" height="360" rx="8" fill="#FBF4E6" stroke="#E3CFA8"/>
+    <rect x="602" y="86" width="184" height="176" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+    <rect x="602" y="270" width="184" height="176" rx="8" fill="#F2F5F9" stroke="#D3DDE7"/>
+    <rect x="796" y="86" width="184" height="360" rx="8" fill="#EDF6F1" stroke="#C5DFD1"/>
+    <rect x="20" y="456" width="470" height="136" rx="8" fill="#FBEFEE" stroke="#E6C5C2"/>
+    <rect x="510" y="456" width="470" height="136" rx="8" fill="#EDF2F8" stroke="#C4D4E4"/>
+
+    <g>
+      <text x="38" y="112" font-size="14" font-weight="700" fill="#10243A">关键伙伴</text>
+      <text x="38" y="130" font-size="10.5" fill="#738092">Key Partners</text>
+      <text x="38" y="156" font-size="11.5" fill="#263445">· 供应商与代工厂</text>
+      <text x="38" y="176" font-size="11.5" fill="#263445">· 渠道与平台合作</text>
+      <text x="38" y="196" font-size="11.5" fill="#263445">· 技术与内容伙伴</text>
+      <text x="38" y="216" font-size="11.5" fill="#263445">· 资本与政府资源</text>
+      <text x="38" y="246" font-size="10.5" fill="#738092">哪些活动必须外部合作？</text>
+    </g>
+    <g>
+      <text x="232" y="112" font-size="14" font-weight="700" fill="#10243A">关键业务</text>
+      <text x="232" y="130" font-size="10.5" fill="#738092">Key Activities</text>
+      <text x="232" y="156" font-size="11.5" fill="#263445">· 研发与产品设计</text>
+      <text x="232" y="176" font-size="11.5" fill="#263445">· 生产 / 交付 / 服务</text>
+      <text x="232" y="196" font-size="11.5" fill="#263445">· 营销与销售</text>
+      <text x="232" y="216" font-size="11.5" fill="#263445">· 平台运营与数据</text>
+    </g>
+    <g>
+      <text x="232" y="296" font-size="14" font-weight="700" fill="#10243A">核心资源</text>
+      <text x="232" y="314" font-size="10.5" fill="#738092">Key Resources</text>
+      <text x="232" y="340" font-size="11.5" fill="#263445">· 人才与组织能力</text>
+      <text x="232" y="360" font-size="11.5" fill="#263445">· 技术与知识产权</text>
+      <text x="232" y="380" font-size="11.5" fill="#263445">· 品牌与客户数据</text>
+      <text x="232" y="400" font-size="11.5" fill="#263445">· 资金与实体资产</text>
+    </g>
+    <g>
+      <text x="426" y="112" font-size="14" font-weight="700" fill="#10243A">价值主张</text>
+      <text x="426" y="130" font-size="10.5" fill="#738092">Value Propositions</text>
+      <text x="426" y="158" font-size="11.5" fill="#263445">· 解决什么核心问题？</text>
+      <text x="426" y="178" font-size="11.5" fill="#263445">· 比替代方案好在哪里？</text>
+      <text x="426" y="198" font-size="11.5" fill="#263445">· 性能 / 成本 / 体验</text>
+      <text x="426" y="218" font-size="11.5" fill="#263445">· 风险降低与身份认同</text>
+      <rect x="424" y="240" width="152" height="58" rx="6" fill="#10243A"/>
+      <text x="500" y="262" font-size="11" font-weight="700" fill="#C6A56B" text-anchor="middle">一句话检验</text>
+      <text x="500" y="280" font-size="10.5" fill="#E7ECF2" text-anchor="middle">为【谁】解决【什么问题】</text>
+      <text x="500" y="294" font-size="10.5" fill="#E7ECF2" text-anchor="middle">因为【什么差异】</text>
+      <text x="426" y="330" font-size="11.5" fill="#263445">· 必须可被客户感知</text>
+      <text x="426" y="350" font-size="11.5" fill="#263445">· 必须可被组织交付</text>
+      <text x="426" y="370" font-size="11.5" fill="#263445">· 必须能支撑溢价或复购</text>
+    </g>
+    <g>
+      <text x="620" y="112" font-size="14" font-weight="700" fill="#10243A">客户关系</text>
+      <text x="620" y="130" font-size="10.5" fill="#738092">Customer Relationships</text>
+      <text x="620" y="156" font-size="11.5" fill="#263445">· 自助 / 社群 / 专属服务</text>
+      <text x="620" y="176" font-size="11.5" fill="#263445">· 获取、留存、增购</text>
+      <text x="620" y="196" font-size="11.5" fill="#263445">· 服务成本与体验</text>
+      <text x="620" y="216" font-size="11.5" fill="#263445">· 信任与口碑机制</text>
+    </g>
+    <g>
+      <text x="620" y="296" font-size="14" font-weight="700" fill="#10243A">渠道通路</text>
+      <text x="620" y="314" font-size="10.5" fill="#738092">Channels</text>
+      <text x="620" y="340" font-size="11.5" fill="#263445">· 认知 → 购买 → 交付</text>
+      <text x="620" y="360" font-size="11.5" fill="#263445">· 线上与线下组合</text>
+      <text x="620" y="380" font-size="11.5" fill="#263445">· 渠道成本与覆盖</text>
+      <text x="620" y="400" font-size="11.5" fill="#263445">· 售后与反馈闭环</text>
+    </g>
+    <g>
+      <text x="814" y="112" font-size="14" font-weight="700" fill="#10243A">客户细分</text>
+      <text x="814" y="130" font-size="10.5" fill="#738092">Customer Segments</text>
+      <text x="814" y="156" font-size="11.5" fill="#263445">· 谁最痛、最愿付费？</text>
+      <text x="814" y="176" font-size="11.5" fill="#263445">· 需求与决策链</text>
+      <text x="814" y="196" font-size="11.5" fill="#263445">· 规模与增长性</text>
+      <text x="814" y="216" font-size="11.5" fill="#263445">· 获客成本与生命周期价值</text>
+      <text x="814" y="246" font-size="10.5" fill="#738092">先服务好一类人，</text>
+      <text x="814" y="264" font-size="10.5" fill="#738092">再谈扩张。</text>
+      <text x="814" y="300" font-size="11.5" fill="#263445">· B2B 还是 B2C？</text>
+      <text x="814" y="320" font-size="11.5" fill="#263445">· 决策者 / 使用者 / 付费者</text>
+      <text x="814" y="340" font-size="11.5" fill="#263445">· 高频还是低频？</text>
+    </g>
+    <g>
+      <text x="38" y="482" font-size="14" font-weight="700" fill="#10243A">成本结构</text>
+      <text x="38" y="500" font-size="10.5" fill="#738092">Cost Structure</text>
+      <text x="38" y="526" font-size="11.5" fill="#263445">· 固定成本 vs 变动成本</text>
+      <text x="38" y="546" font-size="11.5" fill="#263445">· 最大成本项与规模效应</text>
+      <text x="38" y="566" font-size="11.5" fill="#263445">· 获客成本与履约成本</text>
+    </g>
+    <g>
+      <text x="528" y="482" font-size="14" font-weight="700" fill="#10243A">收入来源</text>
+      <text x="528" y="500" font-size="10.5" fill="#738092">Revenue Streams</text>
+      <text x="528" y="526" font-size="11.5" fill="#263445">· 一次性买断 / 订阅 / 佣金 / 广告</text>
+      <text x="528" y="546" font-size="11.5" fill="#263445">· 定价逻辑与支付意愿</text>
+      <text x="528" y="566" font-size="11.5" fill="#263445">· 毛利结构与回款周期</text>
+    </g>
+  </g>
+  <text x="30" y="620" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#738092">提示：画布不是填表比赛——每一格都应能回答“凭什么”，并用真实访谈或数据验证。</text>
+</svg>

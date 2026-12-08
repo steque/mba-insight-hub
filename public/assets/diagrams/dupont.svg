@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="dupontTitle dupontDesc">
+  <title id="dupontTitle">杜邦分析模型</title>
+  <desc id="dupontDesc">ROE 拆解为净利率、总资产周转率与权益乘数，分别对应盈利能力、运营效率与财务杠杆。</desc>
+  <rect width="1000" height="620" fill="#FFFFFF"/>
+  <text x="48" y="52" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#10243A">杜邦分析：把 ROE 拆成三个可管理的杠杆</text>
+  <text x="48" y="80" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#738092">ROE = 净利率 × 总资产周转率 × 权益乘数；同一回报率可能来自完全不同的经营质量。</text>
+
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="390" y="104" width="220" height="64" rx="10" fill="#10243A"/>
+    <text x="500" y="130" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">净资产收益率 ROE</text>
+    <text x="500" y="152" font-size="11.5" fill="#C6A56B" text-anchor="middle">净利润 ÷ 股东权益</text>
+
+    <rect x="52" y="212" width="260" height="82" rx="10" fill="#EDF6F1" stroke="#C5DFD1"/>
+    <text x="182" y="240" font-size="15" font-weight="700" fill="#10243A" text-anchor="middle">净利率</text>
+    <text x="182" y="260" font-size="11" fill="#738092" text-anchor="middle">盈利能力 · 净利润 ÷ 营业收入</text>
+    <text x="182" y="280" font-size="11" fill="#4A5A6B" text-anchor="middle">定价权、成本控制、产品结构</text>
+
+    <rect x="370" y="212" width="260" height="82" rx="10" fill="#EDF2F8" stroke="#C4D4E4"/>
+    <text x="500" y="240" font-size="15" font-weight="700" fill="#10243A" text-anchor="middle">总资产周转率</text>
+    <text x="500" y="260" font-size="11" fill="#738092" text-anchor="middle">运营效率 · 营业收入 ÷ 总资产</text>
+    <text x="500" y="280" font-size="11" fill="#4A5A6B" text-anchor="middle">库存、应收、资产利用效率</text>
+
+    <rect x="688" y="212" width="260" height="82" rx="10" fill="#FBF4E6" stroke="#E3CFA8"/>
+    <text x="818" y="240" font-size="15" font-weight="700" fill="#10243A" text-anchor="middle">权益乘数</text>
+    <text x="818" y="260" font-size="11" fill="#738092" text-anchor="middle">财务杠杆 · 总资产 ÷ 股东权益</text>
+    <text x="818" y="280" font-size="11" fill="#4A5A6B" text-anchor="middle">负债水平与偿债风险</text>
+
+    <line x1="470" y1="168" x2="190" y2="206" stroke="#8C9AAB" stroke-width="1.5"/>
+    <line x1="500" y1="168" x2="500" y2="206" stroke="#8C9AAB" stroke-width="1.5"/>
+    <line x1="530" y1="168" x2="810" y2="206" stroke="#8C9AAB" stroke-width="1.5"/>
+    <text x="318" y="192" font-size="12" fill="#738092">×</text>
+    <text x="505" y="192" font-size="12" fill="#738092">×</text>
+
+    <rect x="52" y="342" width="260" height="92" rx="8" fill="#FFFFFF" stroke="#D3DDE7"/>
+    <text x="70" y="366" font-size="11.5" font-weight="700" fill="#10243A">进一步拆解</text>
+    <text x="70" y="388" font-size="11" fill="#263445">毛利率 − 费用率 = 净利率</text>
+    <text x="70" y="408" font-size="11" fill="#263445">关注：毛利结构、销售/管理费用</text>
+
+    <rect x="370" y="342" width="260" height="92" rx="8" fill="#FFFFFF" stroke="#D3DDE7"/>
+    <text x="388" y="366" font-size="11.5" font-weight="700" fill="#10243A">进一步拆解</text>
+    <text x="388" y="388" font-size="11" fill="#263445">存货周转 + 应收周转 + 固定资产周转</text>
+    <text x="388" y="408" font-size="11" fill="#263445">关注：现金周期与资产质量</text>
+
+    <rect x="688" y="342" width="260" height="92" rx="8" fill="#FFFFFF" stroke="#D3DDE7"/>
+    <text x="706" y="366" font-size="11.5" font-weight="700" fill="#10243A">进一步拆解</text>
+    <text x="706" y="388" font-size="11" fill="#263445">权益乘数 = 1 ÷ (1 − 资产负债率)</text>
+    <text x="706" y="408" font-size="11" fill="#263445">关注：有息负债、利息保障倍数</text>
+
+    <rect x="52" y="468" width="896" height="76" rx="10" fill="#F7F8FA"/>
+    <text x="72" y="494" font-size="12" font-weight="700" fill="#10243A">教学演算（模拟数据，不代表任何真实企业）</text>
+    <text x="72" y="518" font-size="12" fill="#263445">净利率 8.0%　×　总资产周转率 1.50 次　×　权益乘数 2.00　＝　ROE 24.0%　｜　若杠杆降至 1.5，ROE 降到 18%，说明高回报部分来自负债而非经营效率。</text>
+  </g>
+</svg>
