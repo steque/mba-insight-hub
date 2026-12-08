@@ -176,6 +176,11 @@ try {
   }
 
   await mPage.goto(base + 'index.html', { waitUntil: 'networkidle' });
+  const actions = await mPage.evaluate(() => {
+    const r = document.querySelector('.header-actions').getBoundingClientRect();
+    return { right: r.right, iw: window.innerWidth };
+  });
+  check('移动端头部按钮靠右', actions.iw - actions.right <= 20, `右侧留白 ${Math.round(actions.iw - actions.right)}px`);
   await mPage.click('#menu-open');
   await mPage.waitForTimeout(300);
   check('移动菜单可打开', await mPage.evaluate(() => document.getElementById('mobile-menu').classList.contains('open')));

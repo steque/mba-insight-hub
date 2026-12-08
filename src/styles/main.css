@@ -648,6 +648,7 @@ html[data-theme='dark'] .prose strong { color: #fff; }
 
 @media (max-width: 900px) {
   .main-nav { display: none; }
+  .header-actions { margin-left: auto; }
   .menu-btn { display: inline-flex; }
   .path-grid { grid-template-columns: repeat(2, 1fr); }
   .emba-grid { grid-template-columns: repeat(2, 1fr); }
